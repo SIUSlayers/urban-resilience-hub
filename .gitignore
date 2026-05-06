@@ -1,0 +1,70 @@
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Node / Frontend ----
+node_modules/
+.bower_components/
+.pnpm-store/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.pyre/
+.venv/
+venv/
+ENV/
+env/
+
+# ---- Virtual environments (general) ----
+.venv*/
+
+# ---- Docker / Compose ----
+# Ignore local env files if present
+*.env
+*.env.*
+.env
+
+# ---- IDE / Editors ----
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ---- Build outputs (common) ----
+out/
+dist/
+build/
+
+# ---- Misc ----
+coverage/
+*.log
+*.tmp
+*.swp
+*.swo
+
+# ---- Git ----
+# Keep local changes private
+*.local
+
